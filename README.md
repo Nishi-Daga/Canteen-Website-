@@ -1,9 +1,9 @@
 # Canteen-Website-
 Canteen Website for online ordering food 
 
-🍽️ Canteen Website – Project Documentation
+Canteen Website – Project Documentation
 
-📌 Project Objective
+Project Objective
 
 The objective of this project is to develop an easy-to-use online canteen ordering system that allows students to browse menu items, place orders, and view prices. The admin can manage menu items, update prices, and track total revenue.
 The project aims to:
@@ -13,17 +13,17 @@ The project aims to:
 •	Maintain a clean and structured database for orders and menu items
 ________________________________________
 
-📊 Dataset Source
+ Dataset Source
 
 The data used in this project comes from the MySQL database, included in the SQL file provided in the repository:
-📁 canteen_db.sql
+ canteen_db.sql
 •	Contains menu items table
 •	Contains orders table
 •	Includes structure + sample entries
 This SQL file acts as the dataset for the project.
 ________________________________________
 
-🛠️ Steps Performed
+ Steps Performed
 
 1. Frontend Development
 •	Designed using HTML, CSS, and JavaScript
@@ -70,7 +70,7 @@ ________________________________________
 •	Ensured responsive layout
 ________________________________________
 
-📈 Key Results
+Key Results
 
 ✔ Smooth Functionality
 •	Users can view menu items and place orders easily
